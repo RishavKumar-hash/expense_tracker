@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "amount": 500.0,
+        "category": "food",
+        "description": "eggroll",
+        "date": "2026-05-20"
+    },
+    {
+        "id": 2,
+        "amount": 700.0,
+        "category": "gas",
+        "description": "gas",
+        "date": "2026-05-20"
+    },
+    {
+        "id": 3,
+        "amount": 600.0,
+        "category": "grocery",
+        "description": "sabji",
+        "date": "2026-05-20"
+    }
+]
